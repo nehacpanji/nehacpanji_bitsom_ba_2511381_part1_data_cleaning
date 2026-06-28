@@ -103,5 +103,5 @@ The repository includes screenshots showing:
 
 - Raw dataset preview
 - Cleaned dataset preview
-- Pivot summary output 1
-- Pivot summary output 2
+- Pivot summary output 1 : Sales and profit by category and sub-category
+- Pivot summary output 2 : Profit margin by customer segment
